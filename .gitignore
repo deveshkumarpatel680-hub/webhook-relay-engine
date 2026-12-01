@@ -1,0 +1,20 @@
+# Python virtual environment & bytecode
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testing & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite databases & runtime outputs
+*.db
+*.sqlite3
+output/
+
+# Environment variables & editor settings
+.env
+.vscode/
+.DS_Store

@@ -1,0 +1,20 @@
+[
+  {
+    "subscriber_id": "sub-billing-01",
+    "name": "Billing Ledger Service",
+    "target_url": "https://httpbin.org/post",
+    "secret": "whsec_billing_9f8a7b6c5d4e3f2a",
+    "event_types": ["payment.succeeded", "payment.failed"],
+    "rate_limit_per_sec": 10,
+    "active": true
+  },
+  {
+    "subscriber_id": "sub-analytics-02",
+    "name": "Risk & Fraud Analytics",
+    "target_url": "https://httpbin.org/status/503",
+    "secret": "whsec_analytics_1a2b3c4d5e6f7g8h",
+    "event_types": ["payment.succeeded", "refund.issued"],
+    "rate_limit_per_sec": 5,
+    "active": true
+  }
+]

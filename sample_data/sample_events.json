@@ -1,0 +1,22 @@
+[
+  {
+    "idempotency_key": "idem-evt-9001",
+    "event_type": "payment.succeeded",
+    "payload": {
+      "txn_ref": "TXN-5001",
+      "amount": "1499.00",
+      "currency": "INR",
+      "customer_id": "CUST-104"
+    }
+  },
+  {
+    "idempotency_key": "idem-evt-9002",
+    "event_type": "refund.issued",
+    "payload": {
+      "txn_ref": "TXN-4890",
+      "amount": "299.00",
+      "currency": "INR",
+      "reason": "duplicate_charge"
+    }
+  }
+]
